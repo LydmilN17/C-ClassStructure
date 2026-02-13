@@ -1,0 +1,4 @@
+C:\Users\PC-03\Desktop\9 k OOP\MyfirstClass\obj\Debug\net8.0\MyfirstClass.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC-03\Desktop\9 k OOP\MyfirstClass\obj\Debug\net8.0\MyfirstClass.AssemblyInfoInputs.cache
+C:\Users\PC-03\Desktop\9 k OOP\MyfirstClass\obj\Debug\net8.0\MyfirstClass.AssemblyInfo.cs
+C:\Users\PC-03\Desktop\9 k OOP\MyfirstClass\obj\Debug\net8.0\MyfirstClass.csproj.CoreCompileInputs.cache
